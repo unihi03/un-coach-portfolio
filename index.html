@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>박상언 (PARK SANG-UN) | Baseball Player &amp; Data Coach</title>
+  <meta
+    name="description"
+    content="감이 아닌 근거로, 훈련이 아닌 성장을 설계한다. 명지대학교 스포츠경영학 전공 야구 선수 겸 데이터 기반 코치 박상언의 개인 PR 포트폴리오."
+  />
+
+  <!-- Fonts: Pretendard + Noto Sans KR + Montserrat + Oswald -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Glassmorphism Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="박상언 홈으로 이동">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.75" />
+            <path d="M7.5 4.8C9.8 7.5 9.8 16.5 7.5 19.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M16.5 4.8C14.2 7.5 14.2 16.5 16.5 19.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-en">PARK SANG-UN</span>
+          <span class="brand-sub">DATA COACH</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 섹션 이동">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-section="hero">HOME</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">PROFILE</a></li>
+          <li><a href="#story" class="nav-link" data-section="story">ROUTINE</a></li>
+          <li><a href="#portfolio" class="nav-link" data-section="portfolio">PORTFOLIO</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">ROADMAP &amp; CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         SECTION 01: HERO BANNER (16:9 Full-Bleed / Ken Burns Slow Zoom)
+         ================================================================= -->
+    <section id="hero" class="hero-section" aria-label="히어로 배너">
+      <div class="hero-media-stage media-slot" data-aspect="16:9">
+        <img
+          class="hero-bg-image hero-kenburns media-el"
+          src="assets/hero-poster.png"
+          alt="야간 야구장 조명 아래 서 있는 박상언 선수 겸 데이터 코치"
+        />
+        <!-- Left 60% Dark Negative Space Gradient Overlay -->
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>MYONGJI UNIV. SPORTS MANAGEMENT · BASEBALL PLAYER &amp; DATA COACH</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-kr">박상언</span>
+            <span class="hero-title-en">PARK SANG-UN</span>
+          </h1>
+
+          <p class="hero-slogan">
+            “감이 아닌 근거로, 훈련이 아닌 성장을 설계한다”
+          </p>
+
+          <p class="hero-subcopy">
+            엘리트 야구 선수 출신의 실전 감각과 스포츠경영학, 생체역학·트래킹 데이터를 결합해
+            선수와 야구 문화를 디자인하는 플레이어 겸 지도자.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#about" class="btn btn-primary">
+              <span>프로필 &amp; 역량 보기</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#portfolio" class="btn btn-outline-light">
+              <span>대표 프로젝트 탐색</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="주요 키워드 요약">
+            <div class="metric-item">
+              <span class="metric-value">240fps</span>
+              <span class="metric-label">고속 모션 분석</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">1 : 1</span>
+              <span class="metric-label">원포인트 맞춤 코칭</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">CLA</span>
+              <span class="metric-label">생체·생태역학 설계</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Right Negative Space Column (40% on Desktop) -->
+        <div class="hero-visual-space" aria-hidden="true"></div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="아래 프로필 섹션으로 스크롤">
+        <span class="scroll-label">SCROLL</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- =================================================================
+         SECTION 02: PROFILE / ABOUT (3:4 Portrait + Bio Table & 4 Core Competencies)
+         ================================================================= -->
+    <section id="about" class="section section-light" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">01 · PROFILE &amp; CORE COMPETENCIES</span>
+          <h2 id="aboutHeading" class="section-title">
+            PLAYER'S INSTINCT, <span class="text-navy-accent">COACH'S EVIDENCE</span>
+          </h2>
+          <p class="section-lead">
+            그라운드 위에서 직접 부딪히며 쌓은 엘리트 선수 경력에 스포츠경영학과 야구 과학 데이터를 더해,
+            선수의 다음 단계를 수치와 구조로 증명합니다.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left 40%: 3:4 Portrait Card -->
+          <div class="about-portrait-col fade-up">
+            <figure class="portrait-card">
+              <div class="media-slot ratio-3-4" data-aspect="3:4">
+                <img
+                  src="assets/profile-portrait.png"
+                  alt="자연광 야구장 덕아웃에서 촬영한 박상언 인물 포트레이트"
+                  class="media-el img-pos-portrait"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="portrait-caption">
+                <div class="caption-top">
+                  <span class="caption-name">박상언 · PARK SANG-UN</span>
+                  <span class="caption-tag">2003 · BASEBALL</span>
+                </div>
+                <p class="caption-desc">명지대학교 스포츠경영학과 · 연현초 &amp; 의왕 베이스볼 아카데미 코치</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Right 60%: Bio Table + 4 Core Competency Cards -->
+          <div class="about-detail-col">
+            <div class="bio-card fade-up">
+              <div class="bio-card-header">
+                <span class="mini-label">ATHLETE &amp; COACH DOSSIER</span>
+                <span class="dossier-code">ID · PSU-2003</span>
+              </div>
+
+              <div class="bio-table-wrap">
+                <table class="bio-table">
+                  <tbody>
+                    <tr>
+                      <th scope="row">이름 / 출생</th>
+                      <td><strong>박상언</strong> / 2003년생</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">학력</th>
+                      <td>
+                        연현초등학교 → 단월중학교 → 장충고등학교 → 명지대학교 스포츠경영학과 3학년 재학
+                        <span class="table-note">(대학 야구부 2학년까지 선수 활동)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">병역</th>
+                      <td>육군 병장 만기전역 <span class="table-note">(2025년 11월 전역)</span></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">주요 경력</th>
+                      <td>
+                        <ul class="career-list">
+                          <li>안양 연현초등학교 야구부 코치</li>
+                          <li>의왕 베이스볼 아카데미 코치 <span class="table-note">(유소년반 및 1:1 원포인트 레슨 전담)</span></li>
+                          <li>안양시 사회인·여자야구 전문 강사 <span class="table-note">(2025년 ~ 현재)</span></li>
+                          <li>前 노원 리틀야구단 코치</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">선수 활동 계획</th>
+                      <td>
+                        <strong>경기도 독립야구단 〈안산 웨이브스〉 합류 예정</strong>
+                        <span class="table-note">(2027년 ~ / 현장 코칭과 현역 선수 생활 병행)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">비전 및 목표</th>
+                      <td><strong>프로야구 선수 도전</strong> 및 <strong>데이터·과학 기반 야구 전문 지도자</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 4 Core Competency Cards -->
+            <div class="competency-grid">
+              <article class="competency-card fade-up">
+                <div class="competency-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                    <path d="M12 12L20 7.5M12 12V21M12 12L4 7.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="competency-index">01</span>
+                <h3 class="competency-title">엘리트 실전 × 스포츠경영</h3>
+                <p class="competency-desc">
+                  장충고·명지대 선수 경력과 스포츠경영학 전공을 결합한 레슨 상품·커리큘럼 기획력
+                </p>
+              </article>
+
+              <article class="competency-card fade-up">
+                <div class="competency-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="5" r="2.2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M6 10.5L12 9L18 10.5M12 9V15M12 15L8 20M12 15L16 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="competency-index">02</span>
+                <h3 class="competency-title">생체역학 &amp; 생태역학 코칭</h3>
+                <p class="competency-desc">
+                  투구 키네틱 체인, 기능해부학, 제약 주도 접근법(CLA) 기반의 부상 방지 및 퍼포먼스 설계
+                </p>
+              </article>
+
+              <article class="competency-card fade-up">
+                <div class="competency-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M4 18V6M4 18H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <path d="M7 14L11 10L14.5 12.5L19 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="19" cy="7" r="1.5" fill="currentColor" />
+                  </svg>
+                </div>
+                <span class="competency-index">03</span>
+                <h3 class="competency-title">240fps &amp; 트래킹 데이터 분석</h3>
+                <p class="competency-desc">
+                  초고속 카메라, TrackMan·Rapsodo 데이터 개념을 활용한 정량적 피드백 시스템
+                </p>
+              </article>
+
+              <article class="competency-card fade-up">
+                <div class="competency-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="5" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M9 11L11 13L15 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M8 20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <span class="competency-index">04</span>
+                <h3 class="competency-title">AI &amp; 디지털 실무 자동화</h3>
+                <p class="competency-desc">
+                  Notion·Google Sheets 수강생 DB 구축 및 생성형 AI 툴을 활용한 야구 미디어 콘텐츠 제작
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 03: STORY / ROUTINE (4:3 Split Cards — Campus vs Field)
+         ================================================================= -->
+    <section id="story" class="section section-surface" aria-labelledby="storyHeading">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">02 · STORY &amp; DAILY ROUTINE</span>
+          <h2 id="storyHeading" class="section-title">
+            CAMPUS &amp; STUDY <span class="title-vs">VS</span> <span class="text-navy-accent">FIELD &amp; COACHING</span>
+          </h2>
+          <p class="section-lead">
+            강의실과 원서에서 검증한 이론을 그라운드의 60분 레슨으로 연결하는 이중 트랙 루틴.
+          </p>
+        </div>
+
+        <div class="routine-grid">
+          <!-- Left Card: Campus & Research (4:3) -->
+          <article class="routine-card fade-up">
+            <div class="media-slot ratio-4-3" data-aspect="4:3">
+              <img
+                src="assets/routine-campus.png"
+                alt="도서관에서 투구 데이터와 바이오메카닉스 자료를 분석하는 박상언"
+                class="media-el img-pos-campus"
+                loading="lazy"
+              />
+              <span class="card-corner-badge">CAMPUS &amp; STUDY</span>
+            </div>
+
+            <div class="routine-body">
+              <span class="routine-label">ROUTINE 01 · CAMPUS &amp; RESEARCH</span>
+              <h3 class="routine-title">학문과 최신 야구 과학을 탐구하는 학생 연구자</h3>
+              <p class="routine-desc">
+                명지대학교 스포츠경영학과 전공 수업과 더불어 해외 바이오메카닉스 원서(《PITCHING 2.0》 등)와
+                최신 투구 메커니즘 연구 자료를 분석합니다. 직관에 의존하던 기존 야구 지도를 넘어,
+                학술적 근거와 데이터로 움직임을 해석하는 훈련 루틴을 이어갑니다.
+              </p>
+              <div class="routine-tags">
+                <span>#스포츠경영학</span>
+                <span>#PITCHING_2.0</span>
+                <span>#바이오메카닉스</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Card: Field & Coaching (4:3) -->
+          <article class="routine-card fade-up">
+            <div class="media-slot ratio-4-3" data-aspect="4:3">
+              <img
+                src="assets/highlight-stadium.png"
+                alt="조명이 켜진 야구장 그라운드와 마운드 전경"
+                class="media-el img-pos-field"
+                loading="lazy"
+              />
+              <div class="field-subtle-scrim" aria-hidden="true"></div>
+              <span class="card-corner-badge badge-dark">FIELD &amp; COACHING</span>
+            </div>
+
+            <div class="routine-body">
+              <span class="routine-label">ROUTINE 02 · FIELD &amp; COACHING</span>
+              <h3 class="routine-title">“선수 한 명, 코치 한 명. 그 60분에 집중합니다”</h3>
+              <p class="routine-desc">
+                연현초등학교 야구부와 의왕 베이스볼 아카데미 현장에서 유소년부터 성인 사회인·여자야구 선수까지
+                맞춤형 1:1 원포인트 레슨을 진행합니다. 240fps 초고속 영상 분석과 직관적인 언어 번역으로
+                선수 스스로 움직임을 교정할 수 있도록 돕습니다.
+              </p>
+              <div class="routine-tags">
+                <span>#1대1_원포인트레슨</span>
+                <span>#240fps_영상분석</span>
+                <span>#맞춤피드백</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 04: PORTFOLIO / WORKS (1:1 Thumbnails x 3 + Interactive Modal)
+         ================================================================= -->
+    <section id="portfolio" class="section section-light" aria-labelledby="portfolioHeading">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">03 · PORTFOLIO &amp; KEY WORKS</span>
+          <h2 id="portfolioHeading" class="section-title">
+            PROJECTS BUILT WITH <span class="text-navy-accent">DATA &amp; DESIGN</span>
+          </h2>
+          <p class="section-lead">
+            카드를 클릭하면 각 프로젝트의 기획 의도, 실행 방식, 핵심 성과를 담은 상세 리포트를 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 01 -->
+          <article class="project-card fade-up" data-project-id="academy" tabindex="0" role="button" aria-label="의왕 베이스볼 아카데미 1:1 데이터 피드백 시스템 상세 리포트 보기">
+            <div class="media-slot ratio-1-1" data-aspect="1:1">
+              <img
+                src="assets/work-academy.png"
+                alt="덕아웃 벤치 위 투구 트래킹 데이터 태블릿과 야구공, 스톱워치"
+                class="media-el img-pos-academy"
+                loading="lazy"
+              />
+              <span class="project-num">01</span>
+            </div>
+
+            <div class="project-body">
+              <span class="project-category">COACHING SYSTEM &amp; DATA</span>
+              <h3 class="project-title">의왕 베이스볼 아카데미 1:1 데이터 피드백 시스템</h3>
+              <p class="project-summary">
+                유소년반(8명 정원)과 성인·엘리트 '1회 원포인트 레슨' 프로그램을 기획·운영하며
+                240fps 영상 분석 및 월간 개인 성장 리포트(PPTX/PDF) 체계를 도입한 프로젝트.
+              </p>
+              <button type="button" class="btn-report" data-open-modal="academy">
+                <span>상세 리포트 보기</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card fade-up" data-project-id="channel" tabindex="0" role="button" aria-label="야구 콘텐츠 채널 야구공원 런칭 상세 리포트 보기">
+            <div class="media-slot ratio-1-1 channel-photo-slot" data-aspect="1:1">
+              <img
+                src="assets/ingu.png"
+                alt="야구공원 마스코트 공인구(인구) 캐릭터 일러스트"
+                class="media-el img-pos-channel"
+                loading="lazy"
+              />
+              <span class="project-num">02</span>
+            </div>
+
+            <div class="project-body">
+              <span class="project-category">SPORTS MEDIA &amp; BRANDING</span>
+              <h3 class="project-title">야구 콘텐츠 채널 '야구공원 (@baseball part)' 런칭</h3>
+              <p class="project-summary">
+                무표정한 야구공 마스코트 '공인구(애칭: 인구)'와 KBO 10개 구단 캐릭터 바리에이션을 기획하여
+                야구 규칙, 상식, 리그 소식을 전달하는 인스타그램 미디어 프로젝트.
+              </p>
+              <button type="button" class="btn-report" data-open-modal="channel">
+                <span>상세 리포트 보기</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card fade-up" data-project-id="scouting" tabindex="0" role="button" aria-label="전국대회 대비 전력 분석 및 스카우팅 리포트 상세 리포트 보기">
+            <div class="media-slot ratio-1-1" data-aspect="1:1">
+              <img
+                src="assets/work-scouting.png"
+                alt="책상 위 야구 전력 분석 클립보드 차트와 가죽 글러브"
+                class="media-el img-pos-scouting"
+                loading="lazy"
+              />
+              <span class="project-num">03</span>
+            </div>
+
+            <div class="project-body">
+              <span class="project-category">PERFORMANCE ANALYSIS</span>
+              <h3 class="project-title">전국대회 대비 전력 분석 및 스카우팅 리포트</h3>
+              <p class="project-summary">
+                모교 안양 연현초등학교 야구부 코치로서 전국대회 본선(서울 사당초전 등)을 앞두고
+                상대 팀의 투타 성향과 경기 패턴을 분석한 실전 전력 분석 프로젝트.
+              </p>
+              <button type="button" class="btn-report" data-open-modal="scouting">
+                <span>상세 리포트 보기</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 05: HIGHLIGHT & CONTACT (16:9 Wide Background + Roadmap & Contact)
+         ================================================================= -->
+    <section id="contact" class="highlight-section" aria-labelledby="contactHeading">
+      <div class="highlight-bg-stage media-slot" data-aspect="16:9">
+        <img
+          src="assets/highlight-stadium.png"
+          alt="노을 지는 야구장 조명과 그라운드 와이드 뷰"
+          class="media-el img-pos-stadium"
+          loading="lazy"
+        />
+        <div class="highlight-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container highlight-container">
+        <div class="glass-panel fade-up">
+          <!-- Philosophy & TMI Highlights -->
+          <div class="philosophy-block">
+            <span class="section-eyebrow eyebrow-light">04 · COACHING PHILOSOPHY &amp; HIGHLIGHT</span>
+            <h2 id="contactHeading" class="philosophy-quote">
+              “추상적인 감각이 아닌, 선수가 스스로 깨닫고 성장할 수 있는 환경(Self-organization)을 설계합니다.”
+            </h2>
+
+            <div class="tmi-badges" aria-label="코치 핵심 키워드 배지">
+              <span class="tmi-badge">#모교_연현초_코치_환원</span>
+              <span class="tmi-badge">#야구공부벌레_PITCHING2.0</span>
+              <span class="tmi-badge">#노션_AI_디지털네이티브</span>
+              <span class="tmi-badge">#안산웨이브스_2027합류</span>
+            </div>
+          </div>
+
+          <hr class="glass-divider" />
+
+          <!-- 2026-2028 Career Roadmap -->
+          <div class="roadmap-block">
+            <div class="roadmap-header">
+              <span class="roadmap-eyebrow">CAREER TRAJECTORY</span>
+              <h3 class="roadmap-title">2026 – 2028 커리어 로드맵</h3>
+            </div>
+
+            <div class="roadmap-grid">
+              <article class="roadmap-item">
+                <div class="roadmap-year">2026</div>
+                <span class="roadmap-phase">FOUNDATION &amp; EXPANSION</span>
+                <p class="roadmap-desc">
+                  명지대 스포츠경영학 3학년 재학 · 현장 코칭(연현초/의왕 아카데미) · '야구공원' 채널 확장 · 현역 복귀를 위한 피지컬·투구 메커니즘 고도화
+                </p>
+              </article>
+
+              <article class="roadmap-item">
+                <div class="roadmap-year">2027</div>
+                <span class="roadmap-phase">PLAYER &amp; COACH DUAL TRACK</span>
+                <p class="roadmap-desc">
+                  경기도 독립야구단 〈안산 웨이브스〉 합류 및 현역 선수 생활 병행 · 실전 경기 감각과 트래킹 데이터 기반 코칭 결합
+                </p>
+              </article>
+
+              <article class="roadmap-item roadmap-item-goal">
+                <div class="roadmap-year">2028</div>
+                <span class="roadmap-phase">PRO STAGE &amp; DATA COACH</span>
+                <p class="roadmap-desc">
+                  명지대학교 졸업 · 독립리그 활약을 발판으로 프로 무대 도전 및 데이터 기반 야구 전문 지도자 도약
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <hr class="glass-divider" />
+
+          <!-- Contact & Links -->
+          <div class="contact-block">
+            <div class="contact-info">
+              <span class="roadmap-eyebrow">CONTACT &amp; CHANNELS</span>
+              <h3 class="contact-heading">함께 성장할 선수, 구단, 프로젝트 문의를 환영합니다.</h3>
+              <p class="contact-sub">
+                1:1 원포인트 레슨, 유소년·사회인 코칭, 야구 데이터 분석 및 콘텐츠 협업
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://www.instagram.com/s.un___july/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card-btn"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8" />
+                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+                    <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="contact-btn-text">
+                  <span class="contact-btn-label">INSTAGRAM · 바로가기</span>
+                  <strong class="contact-btn-value">@s.un___july</strong>
+                </span>
+              </a>
+
+              <a
+                href="mailto:parksangnu@naver.com"
+                class="contact-card-btn"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="contact-btn-text">
+                  <span class="contact-btn-label">EMAIL · 메일 보내기</span>
+                  <strong class="contact-btn-value">parksangnu@naver.com</strong>
+                </span>
+              </a>
+
+              <button
+                type="button"
+                class="contact-card-btn"
+                data-copy-url
+                data-copy-label="포트폴리오 링크"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l2.92-2.92a5 5 0 0 0-7.07-7.07l-1.72 1.71" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-2.92 2.92a5 5 0 0 0 7.07 7.07l1.71-1.71" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="contact-btn-text">
+                  <span class="contact-btn-label">PORTFOLIO LINK</span>
+                  <strong class="contact-btn-value">현재 페이지 링크 복사</strong>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>© 2026 PARK SANG-UN. All Rights Reserved. | AI 기초 기말고사 대체 과제 PR Portfolio</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       INTERACTIVE PORTFOLIO DETAIL MODAL
+       ================================================================= -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="상세 리포트 닫기">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-media-col">
+          <div class="media-slot ratio-1-1 modal-thumb-slot" id="modalMediaSlot" data-aspect="1:1">
+            <img src="" alt="" class="media-el" id="modalImage" />
+            <div class="modal-custom-visual" id="modalCustomVisual" hidden></div>
+          </div>
+
+          <div class="modal-kpi-box" id="modalMetrics"></div>
+        </div>
+
+        <div class="modal-content-col">
+          <span class="modal-category" id="modalCategory">CATEGORY</span>
+          <h3 class="modal-title" id="modalTitle">프로젝트 제목</h3>
+          <p class="modal-summary" id="modalSummary"></p>
+
+          <div class="modal-sections">
+            <div class="modal-section-card">
+              <h4>01 · 기획 의도</h4>
+              <p id="modalIntent"></p>
+            </div>
+
+            <div class="modal-section-card">
+              <h4>02 · 실행 방식</h4>
+              <p id="modalExecution"></p>
+            </div>
+
+            <div class="modal-section-card modal-section-highlight">
+              <h4>03 · 주요 성과 및 인사이트</h4>
+              <p id="modalImpact"></p>
+            </div>
+          </div>
+
+          <div class="modal-tags" id="modalTags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clipboard Copy Toast Notification -->
+  <div class="toast" id="copyToast" role="status" aria-live="polite" aria-atomic="true">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+      <path d="M8.5 12.2L10.8 14.5L15.8 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <span id="toastMessage">클립보드에 복사되었습니다.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
